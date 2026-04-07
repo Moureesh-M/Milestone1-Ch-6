@@ -13,4 +13,8 @@ An anonymous confession app for developers to share their bugs, deadline stress,
 ## Run with:
 npm install && npm start
 
-## Port: 3000
+## Configuration
+Copy `.env.example` to `.env` and update the values as needed.
+
+## Port
+The app reads `PORT` from `.env` and falls back to `3000`.
